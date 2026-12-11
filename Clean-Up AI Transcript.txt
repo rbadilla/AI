@@ -3,6 +3,7 @@
 
 ### Option 1: Direct & Balanced (Recommended)
 
+extract the raw transcript from the selected source, and
 Produce a clean, accurate version of the transcript below by correcting transcription errors (e.g., changing 'RAAC' to 'RAC'), 
 punctuation, and capitalization. Keep the original wording strictly intact without paraphrasing or summarizing. 
 Start your response with: 
