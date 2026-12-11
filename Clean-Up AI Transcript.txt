@@ -23,14 +23,5 @@ Provide a cleaned-up version of the transcript below with corrected punctuation,
 errors (e.g., 'RAAC' to 'RAC'). Keep the original wording completely intact, and output only the corrected transcript 
 without any introductory text.
 
-#1
-Produce a clean, accurate version of the transcript that fixes the remaining 
-transcription errors (like "RAAC" to "RAC") without changing the original wording.
 
-or
-
-#2
-
-Here is the cleaned-up transcript with punctuation, capitalization, and transcription 
-errors corrected while keeping the original wording intact
 
