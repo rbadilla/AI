@@ -2,6 +2,10 @@ Source of the prompt:
 
 https://youtu.be/gWvgcPf3X6o?list=PLcEK828SHrb0osDSZ8yO4Q8NBPdBjAXO_
 
+NOTE:
+On Sat,Dec/12, 2026, the prompt provided by the author does not work at all, it fails (as per originality AI tests) 
+for chatGPT, Claude, Gemini and DeepSeek
+
 The prompt:
 
  have a block of AI-generated text that I want to revise so it sounds like it was written by a human.
