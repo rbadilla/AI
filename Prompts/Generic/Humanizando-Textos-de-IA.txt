@@ -1,0 +1,33 @@
+=================================================================
+Textos de IA
+=================================================================
+Este prompt lo creo ChatGPT
+En ChatGPT lo puedes encontrar en
+https://chatgpt.com/share/6b26b596-34dc-83e9-9025-fdc911f6b8e8
+=================================================================
+Paso 1: 
+En chatgpt le pedi:
+
+"
+Entra a Google, busca sobre las señales de escritura con IA, y hazme una lista de 
+cada patrón que delata que un texto fue generado por IA
+"
+te genera un texo, y le pides lo siguiente:
+
+"
+Convierte todos estos patrones en un set de reglas de escritura que nunca debes romper, 
+y dame un prompt de instrucciones permanente que haga que todo que escribes suene completamente 
+humano y pase los detectores de IA
+"
+y te generara un texto <permanent writing standard>, y te generar un 
+<master prompt I recommend using as your permanent writing standard.>
+
+Este prompt esta guardado en este github como
+
+PERMANENT WRITING STANDARD — NATURAL HUMAN COMMUNICATION
+
+
+
+
+
+=== End of Note =================================================
