@@ -1,0 +1,34 @@
+How to Bullet a Linkedin Post
+-----------------------------------
+
+Prompt
+
+Act as a senior content strategist. Rewrite this LinkedIn post to sound professional, clear, and engaging while keeping my 
+original intent. Improve tone, structure, flow, and readability. My post:
+
+.... and paste here you text ...
+
+and 
+
+
+Add a LinkedIn-style bullet structure to make the post easier to scan, improve visual readability, and emphasize the key technical concepts.
+
+or
+
+Use short, high-impact bullets, visual hooks, strategic bolding, and curiosity-driven transitions. 
+The goal is to make the post easier to scan while encouraging engagement from Oracle DBAs and database professionals.
+
+-------------------------------------------------------------
+
+Act as a senior content strategist. Rewrite below text as a LinkedIn post to sound professional, clear, and engaging while keeping my 
+original intent. Improve tone, structure, flow, and readability. 
+Add a LinkedIn-style bullet structure to make the post easier to scan, improve visual readability, and emphasize the key technical concepts.
+
+My text:
+
+
+
+
+
+
+--- End of Note -----
