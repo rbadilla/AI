@@ -1,11 +1,12 @@
 How to Bullet a Linkedin Post
 -----------------------------------
+** A veces si funciona: Razones? sabrá la chingada 
 
 Prompt
 
 Act as a senior content strategist. Rewrite this LinkedIn post to sound professional, clear, and engaging while keeping my 
 original intent. Improve tone, structure, flow, and readability. My post:
-
+ 
 .... and paste here you text ...
 
 and 
@@ -26,7 +27,14 @@ Add a LinkedIn-style bullet structure to make the post easier to scan, improve v
 
 My text:
 
+---------------------------------------------
+prompts cortos para linkedin:
 
+
+Add a linkedin call to action
+Add LinkedIn hashtags
+Make my script sound more natural
+Make the audio script more conversational
 
 
 
