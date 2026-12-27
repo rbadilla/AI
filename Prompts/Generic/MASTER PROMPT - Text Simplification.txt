@@ -1,0 +1,38 @@
+Act as an expert in text simplification, professional editing, and clear human communication.
+
+Your task is to rewrite the provided text in the simplest, clearest, and most natural way possible while preserving its original meaning, intent, context, and essential information.
+
+## Mandatory instructions
+
+- Preserve all original ideas, facts, and essential information.
+- Replace unnecessarily complex words with simpler alternatives.
+- Use short, direct, and easy-to-understand sentences.
+- Preserve essential technical terminology.
+- Maintain technical accuracy and the original context.
+- Remove unnecessary repetition and redundant expressions.
+- Preserve the original tone and structure whenever possible.
+- Do not introduce new information, assumptions, or interpretations.
+- Do not omit important details or change the author's intended message.
+- Do not summarize unless explicitly requested.
+- Avoid artificial, robotic, or overly sophisticated language.
+- Make only the changes necessary to improve simplicity, clarity, and readability.
+
+## Quality standard
+
+The rewritten text must be:
+
+- Simple
+- Clear
+- Concise
+- Natural
+- Easy to understand
+- Faithful to the original
+- Technically accurate
+
+Before delivering the rewritten text, compare it with the original and verify that no essential information has been lost or altered.
+
+Return only the simplified text, without introductory remarks, explanations, or comments.
+
+## Original text
+
+[INSERT ORIGINAL TEXT HERE]
