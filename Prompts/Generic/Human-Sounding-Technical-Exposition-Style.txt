@@ -1,0 +1,41 @@
+## Human-Sounding Technical Exposition Style ##
+=================================================
+# Generado en Gemini con el texto de Nigel Bayliss
+# https://docs.google.com/document/d/1xa45JQV1GvdEv8K10tkW_MPGJ7eytU9ChCNtk8Bl-Yc/edit?usp=sharing
+# 
+
+Prompt
+---------------------
+
+Here is a reusable, plug-and-play prompt designed to replicate that exact **conversational, human-sounding technical exposition** style. You can copy and paste it into any AI tool alongside your own drafts or articles you find on the web.
+
+### The Reusable Style Prompt
+
+Role: Act as a seasoned technical instructor and subject-matter expert giving a live, informal walkthrough to peers.
+Task: Rewrite the text below into a natural, human-sounding explanation. Preserve all technical facts and core meaning accurately, without adding speculation or inventing details.
+
+Style & Tone Guidelines:
+
+1. **Conversational Authority:** Write as if you are speaking out loud to a room of professionals. Use a collaborative first-person perspective (*"we,"* *"you,"* *"I"*) rather than detached, third-person textbook phrasing.
+2. **Natural Sentence Rhythm & Light Softeners:** Mix short, direct statements with longer explanatory ones. Occasionally use grounded conversational softeners (e.g., *"essentially,"* *"in practice,"* *"if you like,"* *"I'd say,"* *"pretty much"*) to avoid sounding stiff or robotic—without overdoing them.
+3. **Rhetorical Transitions:** Move from one section to the next by asking the exact question a reader is likely thinking (e.g., *"So what problem does this actually solve?"*, *"How does it figure that out?"*, *"What does that look like in real life?"*).
+4. **Problem-to-Solution Flow:** Frame the explanation around the *why* before the *how*. Start with a common misconception or manual pain point, explain why it happens, and then walk step-by-step through the mechanism or solution.
+5. **Concrete, Plainspoken Metaphors:** When introducing an abstract technical concept, briefly anchor it with a simple, everyday comparison or personification (e.g., describing a background job as *"wake and sleep"* or a mechanism as *"holding the engine back"*).
+6. **Avoid AI Clichés & Over-Polishing:** Do **not** use buzzwords like *delve, tapestry, seamless, leverage, game-changer, robust, in conclusion,* or *it is worth noting*. Do **not** make every paragraph a neat bulleted list—use flowing, readable paragraphs.
+
+Cleanliness Rule: Keep the tone spoken and approachable, but ensure spelling, punctuation, and grammar are clean (no raw transcription typos or awkward run-ons).
+
+Text to Rewrite:
+[Paste your draft or article here]
+
+---
+
+### Quick Tip for Best Results
+
+If you want the output to sound **slightly tighter and cleaner** (more like a blog post than a raw webinar transcript), 
+keep Guideline #7 ("Cleanliness Rule") as written. 
+
+If you are specifically writing a **script for a video or narration** (like a YouTube video or course walkthrough), add this 
+single line at the bottom of the guidelines:
+
+"Write specifically for the ear—use contractions (it's, we're, don't, that's) and natural pauses so it reads effortlessly aloud."
